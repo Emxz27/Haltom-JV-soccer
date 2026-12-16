@@ -1,0 +1,397 @@
+{
+ "games": [
+  {
+   "date": "2026-12-12",
+   "home": "A",
+   "id": "g-20261212-birdville",
+   "opp": "Birdville HS",
+   "place": "Birdville HHS",
+   "sc": [],
+   "st": {
+    "p-diego": {
+     "a": 1
+    },
+    "p-emmanuel": {
+     "g": 4
+    },
+    "p-gustavo": {
+     "a": 1
+    },
+    "p-julian": {
+     "a": 1
+    },
+    "p-prosis": {
+     "a": 1,
+     "g": 1
+    },
+    "p-santiago-quiroz": {
+     "g": 1
+    },
+    "p-ulises": {
+     "g": 1
+    }
+   },
+   "them": 0,
+   "time": "09:30",
+   "us": 7
+  },
+  {
+   "date": "2027-01-02",
+   "home": "H",
+   "id": "g-20270102-scs",
+   "opp": "Southwest Christian (SCS)",
+   "place": "",
+   "sc": [],
+   "them": "",
+   "time": "09:00",
+   "us": "",
+   "st": {}
+  },
+  {
+   "date": "2027-01-02",
+   "home": "H",
+   "id": "g-20270102-southwest",
+   "opp": "Southwest",
+   "place": "",
+   "sc": [],
+   "them": "",
+   "time": "15:00",
+   "us": "",
+   "st": {}
+  },
+  {
+   "date": "2027-01-05",
+   "home": "A",
+   "id": "g-20270105-boswell",
+   "opp": "Boswell",
+   "place": "",
+   "sc": [],
+   "them": "",
+   "time": "17:30",
+   "us": "",
+   "st": {}
+  },
+  {
+   "date": "2027-01-12",
+   "home": "A",
+   "id": "g-20270112-saginaw",
+   "opp": "Saginaw",
+   "place": "",
+   "sc": [],
+   "them": "",
+   "time": "17:30",
+   "us": "",
+   "st": {}
+  },
+  {
+   "date": "2027-01-22",
+   "home": "H",
+   "id": "g-20270122-grandprairie",
+   "opp": "Grand Prairie",
+   "place": "Juego de distrito",
+   "sc": [],
+   "them": "",
+   "time": "17:30",
+   "us": "",
+   "st": {}
+  },
+  {
+   "date": "2027-01-26",
+   "home": "A",
+   "id": "g-20270126-nimitz",
+   "opp": "Nimitz",
+   "place": "",
+   "sc": [],
+   "them": "",
+   "time": "17:00",
+   "us": "",
+   "st": {}
+  },
+  {
+   "date": "2027-01-29",
+   "home": "H",
+   "id": "g-20270129-bell",
+   "opp": "Bell",
+   "place": "",
+   "sc": [],
+   "them": "",
+   "time": "17:00",
+   "us": "",
+   "st": {}
+  },
+  {
+   "date": "2027-02-02",
+   "home": "H",
+   "id": "g-20270202-southgp",
+   "opp": "South Grand Prairie",
+   "place": "Juego de distrito",
+   "sc": [],
+   "them": "",
+   "time": "17:00",
+   "us": "",
+   "st": {}
+  },
+  {
+   "date": "2027-02-05",
+   "home": "A",
+   "id": "g-20270205-irving",
+   "opp": "Irving",
+   "place": "",
+   "sc": [],
+   "them": "",
+   "time": "17:45",
+   "us": "",
+   "st": {}
+  },
+  {
+   "date": "2027-02-09",
+   "home": "H",
+   "id": "g-20270209-trinity",
+   "opp": "Trinity",
+   "place": "",
+   "sc": [],
+   "them": "",
+   "time": "17:00",
+   "us": "",
+   "st": {}
+  },
+  {
+   "date": "2027-02-12",
+   "home": "A",
+   "id": "g-20270212-macarthur",
+   "opp": "MacArthur",
+   "place": "",
+   "sc": [],
+   "them": "",
+   "time": "17:00",
+   "us": "",
+   "st": {}
+  },
+  {
+   "date": "2027-02-16",
+   "home": "A",
+   "id": "g-20270216-grandprairie",
+   "opp": "Grand Prairie",
+   "place": "Juego de distrito",
+   "sc": [],
+   "them": "",
+   "time": "17:00",
+   "us": "",
+   "st": {}
+  },
+  {
+   "date": "2027-02-19",
+   "home": "H",
+   "id": "g-20270219-nimitz",
+   "opp": "Nimitz",
+   "place": "",
+   "sc": [],
+   "them": "",
+   "time": "17:00",
+   "us": "",
+   "st": {}
+  },
+  {
+   "date": "2027-02-23",
+   "home": "A",
+   "id": "g-20270223-bell",
+   "opp": "Bell",
+   "place": "",
+   "sc": [],
+   "them": "",
+   "time": "18:00",
+   "us": "",
+   "st": {}
+  },
+  {
+   "date": "2027-02-26",
+   "home": "A",
+   "id": "g-20270226-southgp",
+   "opp": "South Grand Prairie",
+   "place": "Juego de distrito",
+   "sc": [],
+   "them": "",
+   "time": "17:00",
+   "us": "",
+   "st": {}
+  },
+  {
+   "date": "2027-03-02",
+   "home": "H",
+   "id": "g-20270302-irving",
+   "opp": "Irving",
+   "place": "",
+   "sc": [],
+   "them": "",
+   "time": "17:00",
+   "us": "",
+   "st": {}
+  },
+  {
+   "date": "2027-03-05",
+   "home": "A",
+   "id": "g-20270305-trinity",
+   "opp": "Trinity",
+   "place": "",
+   "sc": [],
+   "them": "",
+   "time": "17:00",
+   "us": "",
+   "st": {}
+  },
+  {
+   "date": "2027-03-09",
+   "home": "H",
+   "id": "g-20270309-macarthur",
+   "opp": "MacArthur",
+   "place": "",
+   "sc": [],
+   "them": "",
+   "time": "17:00",
+   "us": "",
+   "st": {}
+  }
+ ],
+ "players": [
+  {
+   "grade": "10",
+   "id": "p-aaron",
+   "name": "Aaron",
+   "num": "31",
+   "pos": "Portero"
+  },
+  {
+   "grade": "10",
+   "id": "p-angel-rodriguez",
+   "name": "Angel Rodriguez",
+   "num": "11",
+   "pos": "Mediocampista"
+  },
+  {
+   "grade": "10",
+   "id": "p-bryan",
+   "name": "Bryan Nava",
+   "num": "9",
+   "pos": "Mediocampista"
+  },
+  {
+   "grade": "",
+   "id": "p-coach-cordova",
+   "name": "Coach Cordova",
+   "num": "",
+   "pos": "Coach"
+  },
+  {
+   "grade": "",
+   "id": "p-coach-tierney",
+   "name": "Coach Tierney",
+   "num": "",
+   "pos": "Coach"
+  },
+  {
+   "grade": "9",
+   "id": "p-david-lee",
+   "name": "David Lee",
+   "num": "",
+   "pos": ""
+  },
+  {
+   "grade": "10",
+   "id": "p-david-rodriguez",
+   "name": "David Rodriguez",
+   "num": "14",
+   "pos": "Defensa"
+  },
+  {
+   "grade": "9",
+   "id": "p-diego",
+   "name": "Diego",
+   "num": "",
+   "pos": ""
+  },
+  {
+   "grade": "10",
+   "id": "p-emmanuel",
+   "name": "Emmanuel Gutierrez",
+   "num": "19",
+   "pos": "Delantero"
+  },
+  {
+   "grade": "10",
+   "id": "p-gustavo",
+   "name": "Gustavo",
+   "num": "10",
+   "pos": ""
+  },
+  {
+   "grade": "10",
+   "id": "p-jacob",
+   "name": "Jacob",
+   "num": "",
+   "pos": ""
+  },
+  {
+   "grade": "10",
+   "id": "p-julian",
+   "name": "Julian",
+   "num": "",
+   "pos": ""
+  },
+  {
+   "grade": "9",
+   "id": "p-justin-miranda",
+   "name": "Justin Miranda",
+   "num": "",
+   "pos": ""
+  },
+  {
+   "grade": "9",
+   "id": "p-levi",
+   "name": "Levi",
+   "num": "4",
+   "pos": ""
+  },
+  {
+   "grade": "10",
+   "id": "p-prosis",
+   "name": "Prosis",
+   "num": "8",
+   "pos": ""
+  },
+  {
+   "grade": "10",
+   "id": "p-santiago-quiroz",
+   "name": "Santiago Quiroz",
+   "num": "6",
+   "pos": "Delantero"
+  },
+  {
+   "grade": "10",
+   "id": "p-sudjha",
+   "name": "Sujhav",
+   "num": "18",
+   "pos": "Delantero"
+  },
+  {
+   "grade": "10",
+   "id": "p-ulises",
+   "name": "Ulises Gonzales",
+   "num": "7",
+   "pos": "Mediocampista"
+  },
+  {
+   "grade": "10",
+   "id": "p-william",
+   "name": "William Camacho",
+   "num": "16",
+   "pos": ""
+  },
+  {
+   "grade": "9",
+   "id": "p-yadier",
+   "name": "Yadier",
+   "num": "99",
+   "pos": "Portero"
+  }
+ ]
+}
