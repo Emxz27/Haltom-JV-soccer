@@ -1,11 +1,14 @@
 {
  "games": [
   {
-   "date": "2026-12-12",
-   "home": "A",
    "id": "g-20261212-birdville",
+   "date": "2026-12-12",
+   "time": "09:30",
    "opp": "Birdville HS",
+   "home": "A",
    "place": "Birdville HHS",
+   "us": 7,
+   "them": 0,
    "sc": [],
    "st": {
     "p-diego": {
@@ -21,8 +24,8 @@
      "a": 1
     },
     "p-prosis": {
-     "a": 1,
-     "g": 1
+     "g": 1,
+     "a": 1
     },
     "p-santiago-quiroz": {
      "g": 1
@@ -30,10 +33,7 @@
     "p-ulises": {
      "g": 1
     }
-   },
-   "them": 0,
-   "time": "09:30",
-   "us": 7
+   }
   },
   {
    "date": "2027-01-02",
