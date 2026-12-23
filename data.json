@@ -393,6 +393,13 @@
    "name": "Yadier",
    "num": "99",
    "pos": "Portero"
+  },
+  {
+   "id": "pmy0ji6avwxq",
+   "num": "5",
+   "name": "Roberto",
+   "pos": "Defensa",
+   "grade": "9"
   }
  ]
 }
