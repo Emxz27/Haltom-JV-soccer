@@ -304,11 +304,11 @@
    "pos": "Defensa"
   },
   {
-   "grade": "9",
    "id": "p-diego",
+   "num": "21",
    "name": "Diego",
-   "num": "",
-   "pos": ""
+   "pos": "Mediocampista",
+   "grade": "9"
   },
   {
    "grade": "10",
