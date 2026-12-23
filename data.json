@@ -346,11 +346,11 @@
    "pos": ""
   },
   {
-   "grade": "9",
    "id": "p-levi",
+   "num": "2",
    "name": "Levi",
-   "num": "4",
-   "pos": ""
+   "pos": "",
+   "grade": "9"
   },
   {
    "grade": "10",
