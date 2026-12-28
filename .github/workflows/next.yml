@@ -1,0 +1,39 @@
+name: Proximo partido
+on:
+  push:
+    paths: [data.json, .github/workflows/next.yml]
+  schedule:
+    - cron: "15 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  next:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import json, datetime as dt
+          from zoneinfo import ZoneInfo
+          today = dt.datetime.now(ZoneInfo("America/Chicago")).date().isoformat()
+          games = json.load(open("data.json")).get("games", [])
+          up = sorted((g for g in games
+                       if g["date"] >= today and (g.get("us") in ("", None) or g.get("them") in ("", None))),
+                      key=lambda g: (g["date"], g.get("time") or ""))
+          out = {"label": "No upcoming games", "opp": "", "date": "", "time": ""}
+          if up:
+              g = up[0]
+              d = dt.date.fromisoformat(g["date"])
+              t = g.get("time")
+              out = {"label": "Next",
+                     "opp": ("@ " if g.get("home") == "A" else "vs ") + g["opp"],
+                     "date": f"{d:%a, %b} {d.day}",
+                     "time": dt.datetime.strptime(t, "%H:%M").strftime("%I:%M %p").lstrip("0") if t else ""}
+          json.dump(out, open("next.json", "w"))
+          PY
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add next.json
+          git diff --cached --quiet || (git commit -m "next.json" && git push)
